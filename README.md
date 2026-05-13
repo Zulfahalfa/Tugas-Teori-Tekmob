@@ -1,17 +1,36 @@
-# remindertugas
+# Tugas-Teori-Tekmob - Reminder Tugas App
 
-A new Flutter project.
+A Flutter application for managing and reminding about tasks/assignments (Tugas).
+
+## Features
+
+- 📝 Add, edit, and delete tasks
+- ⏰ Set deadlines with date and time
+- 🎯 Priority levels (Tinggi, Sedang, Rendah)
+- ✅ Mark tasks as completed
+- 🎨 Beautiful pink-themed user interface
+- 📊 Filter tasks (All, Pending, Completed)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This is a Flutter project built with Material Design 3.
 
-A few resources to get you started if this is your first Flutter project:
+### Prerequisites
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter SDK
+- Dart
+- Android Studio / Xcode (for mobile development)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Installation
+
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
+
+### Technologies Used
+
+- Flutter
+- Dart
+- Material Design 3
+
+For more information about Flutter, visit the [official documentation](https://docs.flutter.dev/)
